@@ -1,0 +1,11 @@
+Options -Indexes
+DirectoryIndex index.php
+RewriteEngine On
+
+# закрываем служебные файлы
+RewriteRule ^(app|config\.php|config\.example\.php|schema\.sql|README\.md)(/|$) - [F,L]
+
+# все несуществующие пути отправляем во front controller
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [L]

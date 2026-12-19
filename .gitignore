@@ -1,0 +1,8 @@
+config.php
+uploads/*
+!uploads/.gitkeep
+!uploads/thumbs/
+uploads/thumbs/*
+!uploads/thumbs/.gitkeep
+vendor/
+.DS_Store
